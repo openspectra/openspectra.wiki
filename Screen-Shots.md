@@ -1,6 +1,7 @@
 1.  Shows a greyscale image in both the 1 to 1 size display and zoom window.  Note the locator square in the 1 to 1 window indicates what is being viewed in the zoom window.  You can also see the histogram window with the data both before and after adjustment for display.  And finally the spectral plot for 1 pixel from the image.
 
-![screenShot1](wiki/images/screenShot1.jpeg)
+![screenShot1](images/screenShot1.jpeg)
+![screenShot1](images/screenShot1.jpeg)
 
 2.  Same as 1 but we've selected 3 bands to form an RGB color image.
 
