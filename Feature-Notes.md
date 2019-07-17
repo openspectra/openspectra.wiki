@@ -1,5 +1,5 @@
 - Describes some of the implemented features and notes limitations
-- Note, you may also want to refer to the [screen shots page](screenShots/Screen-Shots) for reference.
+- Note, you may also want to refer to the [screen shots page](Screen-Shots) for reference.
 ### Region of Interest
 
 ##### Polygon selection
