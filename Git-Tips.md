@@ -58,8 +58,8 @@ git remote -v
 ````
 - Show your remote repository name(s).  There maybe more than one but in our case we just have one right now.  For our project the output will look something like,
 ````
-    origin	https://github.com/openspectra/openspectra.git (fetch)
-    origin	https://github.com/openspectra/openspectra.git (push)
+    origin  https://github.com/openspectra/openspectra.git (fetch)
+    origin  https://github.com/openspectra/openspectra.git (push)
 ````
 - This comes in handy if you're dealing with one or more "forks", that is copies of the "main" repository.  So by convention the "main" repository is "origin" and you can give any other forks you might need to work with different short names.  We'll try to avoid forks for now as they add a bit of complexity we don't really need them right now.
 
