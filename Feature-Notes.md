@@ -24,3 +24,16 @@
 	- Save it, write it out to a file.
 - Click on the region's name to edit the name.  Note the name in title of band stats should update too.
 - Closing the Region of Interest window will remove all the regions and close any band stats plots currently open.
+
+### 9/6/2019 master branch updates
+### Sub Cube
+- A subset of a data file can be save to a new data file and an updated header file will be generated to match.
+- This feature can be accessed via the File -> Save menu item.
+- When activated a save dialog window will open.  If a band or file was selected in the band list window that file will appear in the save dialog in the "Original File" drop down.  If no bands or files were selected and multiple files are open all open files will be available in the "Original File" drop down and one of them will need to be selected to proceed.
+- When an "Original File" has been selected either by the user or by default the rest of the dialog will be populated with the source file's dimensions and interleave type.
+- The user can then select the desired dimensions for the new data cube.
+	- Line and sample ranges need to be contiguous and the UI will enforce this.
+	- Bands can be selected with a combination or ranges and/or individual bands.  For example to select bands 1 through 5, 13 and 15, and 18 through 20 enter "1-5,13,15,18-20" in the "Bands" edit field.
+- Once the new sub cube dimensions are defined hit the "Save" button to write it to the file system.
+- A default name based on the source file name and dimensions of the new cube will be generated but the user can name it as they like.
+- After saving the dialog will remain open in case adjustments are needed.  Hit "Cancel" or the platform specific window close button to dismiss the dialog.
