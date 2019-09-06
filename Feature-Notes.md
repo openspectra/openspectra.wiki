@@ -37,3 +37,12 @@
 - Once the new sub cube dimensions are defined hit the "Save" button to write it to the file system.
 - A default name based on the source file name and dimensions of the new cube will be generated but the user can name it as they like.
 - After saving the dialog will remain open in case adjustments are needed.  Hit "Cancel" or the platform specific window close button to dismiss the dialog.
+
+### Band List improvements
+- Selection of bands or files in the "Band List" window have been improved a bit particularly when in "RGB mode".  The UI will enforce selection of the three bands all be from the same file.  
+- If bands have been selected and then a file or band from another file is selected the previously selected bands will be un-selected.
+
+### Closing files
+- File open in the "Band List" window can now be closed.  With one or more bands from a file or the file itself selected use the File -> Close menu item to close the file.
+- Closing a file will also close any open images, plots, or regions of interest associated with the file.
+- At this time **no** warning is presented before closing the open items.
