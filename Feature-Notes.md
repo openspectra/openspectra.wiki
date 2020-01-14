@@ -1,4 +1,4 @@
-- Describes some of the implemented features and notes limitations
+- Describes some of the implemented features and notes limitations arranged from oldest to newest down the page.
 - Note, you may also want to refer to the [screen shots page](Screen-Shots) for reference.
 ### Region of Interest
 
@@ -46,3 +46,37 @@
 - File open in the "Band List" window can now be closed.  With one or more bands from a file or the file itself selected use the File -> Close menu item to close the file.
 - Closing a file will also close any open images, plots, or regions of interest associated with the file.
 - At this time **no** warning is presented before closing the open items.
+
+### OpenSpectra version 1.0 release notes, 1/13/2020
+
+* Dependencies for the project have been updated in requirements.txt.  You'll need to run 
+
+      pip install -r requirements.txt
+
+  again from the top level project directory.
+* Menu system updates
+  * Most user interactions can now be performed via the menu system which includes keyboard short cuts for all actions.
+  * Menus are context sensitive based on the currently selected window in the application.  So if menu action doesn't apply in the current context it will be disabled or have no effect.  Some menu actions also have different functionality depending on the selected window.  For example Save will open the "Save Sub Cube" dialog if the Band List window is selected or the save image dialog if an image is selected.
+  * Zoom controls have been removed from the zoom image window and should now be acessed via the menu system or keyboard shortcuts under the Window menu when a zoom image window is the active window.
+  * Zoom factor can now also be adjusted via a slider control that can be opened under the Window menu.
+  * Spectral and histogram plots are now only open on demand via their menu items under the Plot menu when an image window is the currently selected window.
+
+* Smoothing for zoomed images was disabled so individual pixels could be more easily identified when the image is zoomed in.
+* Added the ability to save an image as a .jpg, .png, or .xmp using the Save menu item when an image window is the current window.
+* Added support for opening image files using a worker thread to prevent the UI from locking up when opening large images.  Other operations would benefit from similar support and will be addressed in future releases.  In case this feature fails to function correctly it can disabled via the app's configuration file found at,
+
+	`OpenSpectra/openspectra/config/openspectra.properties`
+
+by setting 
+
+	ThreadingEnabled=False
+
+* Region of interest cooridinates calculation has been fixed.  Previously the calculation was adjusting for rotation in the wrong direction.
+* Error handling has been improved to try to prevent common errors from crashing the application entirely.  These error should now be caught and displayed to the user via a simple dialog box that contains an error message and a stack trace in the details section.
+* Logging has been reduced to the level of INFO and is now much less verbose.  Logging levels can be adjusted via the configuration file at,
+
+	`OpenSpectra/openspectra/config/logging.conf`
+
+* User will now be warned if they try to open a data file with the same name as one that is already opened.
+* Various bug fixes, see the Issues section.
+* Old or obsolete code and comments have been removed to reduce clutter.
